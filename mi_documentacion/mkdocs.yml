@@ -1,0 +1,4 @@
+site_name: Mi Documentación
+site_description: Documentación del proyecto
+theme:
+  name: material
